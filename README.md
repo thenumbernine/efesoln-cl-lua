@@ -1,6 +1,6 @@
-![](https://cdn.rawgit.com/thenumbernine/efesoln-cl-lua/master/images/pic.png)
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+![](https://cdn.rawgit.com/thenumbernine/efesoln-cl-lua/master/images/pic.png)
 
 ## Newton descent across the Einstein Field Equation constraints
 
@@ -51,7 +51,7 @@ This is probably due to the fact that my Newton descent is currently implemented
 The alpha values at the matter boundary are extremizing, but staying zero elsewhere where the matter gradient is zero.
 This is probably because the gradient of the 1st kind Christoffel symbols is equal to zero for the continuous equation,
 whereas the gradient of the discrete is equal to the difference of the left and right metrics.
-If the discrete gradient was used, the alpha values might get propogated outward from the matter boundary. 
+If the discrete gradient was used, the alpha values might get propogated outward from the matter boundary.
 
 I've added Conjugate Residual, GMRES, and JFNK solvers now. Convergence with these is still ugly.
 
