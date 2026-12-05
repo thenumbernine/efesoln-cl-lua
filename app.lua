@@ -239,7 +239,7 @@ function App:update()
 		end
 	end
 
-	gl.glClear(bit.bor(gl.GL_COLOR_BUFFER_BIT, gl.GL_DEPTH_BUFFER_BIT))
+	gl.glClear(gl.GL_COLOR_BUFFER_BIT | gl.GL_DEPTH_BUFFER_BIT)
 
 	gl.glMatrixMode(gl.GL_PROJECTION)
 	gl.glLoadIdentity()
@@ -357,10 +357,9 @@ function App:updateGUI()
 	--local size = ig.igGetWindowSize()
 	if ig.luatableInputTextMultiline('code', self.solver, 'displayCode',
 		ig.ImVec2(400, 200),--ig.ImVec2(size.x, size.y - 56),
-		bit.bor(
-			ig.ImGuiInputTextFlags_EnterReturnsTrue,
-			ig.ImGuiInputTextFlags_AllowTabInput
-		))
+		ig.ImGuiInputTextFlags_EnterReturnsTrue
+		| ig.ImGuiInputTextFlags_AllowTabInput
+	)
 	or ig.igButton('refresh')
 	then
 		self.solver.displayVarIndex = 0
